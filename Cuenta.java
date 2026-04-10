@@ -25,6 +25,9 @@ public class Cuenta {
     public void setTitular(Cliente titular) {
         this.titular = titular;
     }
-    
+    @Override
+    public String toString() {
+        return "Cuenta [numeroCuenta=" + numeroCuenta + ", saldo=" + saldo + ", titular=" + titular + "]";
+    }
     
 }
