@@ -55,5 +55,10 @@ public class Cliente{
     public void setFechaDeNacimiento(LocalDate fechaDeNacimiento) {
         this.fechaDeNacimiento = fechaDeNacimiento;
     }
+    @Override
+    public String toString() {
+        return "Cliente [dni=" + dni + ", nombre=" + nombre + ", apellidos=" + apellidos + ", direccion=" + direccion
+                + ", localidad=" + localidad + ", fechaDeNacimiento=" + fechaDeNacimiento + "]";
+    }
     
 }
