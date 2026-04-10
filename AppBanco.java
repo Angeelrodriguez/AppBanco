@@ -7,5 +7,6 @@ public class AppBanco {
         System.out.println(c1.getApellidos());
         Cuenta cuenta1 = new Cuenta(122545, 118565.5, c1);
         System.out.println(cuenta1);
+        System.out.println("Fin de programa");
     }
 }
