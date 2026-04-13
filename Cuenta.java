@@ -25,6 +25,25 @@ public class Cuenta {
     public void setTitular(Cliente titular) {
         this.titular = titular;
     }
+    public void ingreso(double cantidad){
+        if(cantidad<0){
+            System.out.println("La cantidad no puede ser negativa");
+            return;
+        }
+        if (cantidad>saldo){
+            System.out.println("No hay suficiente saldo");
+        }
+            saldo += cantidad;
+            System.out.println("Se ha ingresado la cantidad de "+cantidad+"€");
+    }
+    public void retiro(double cantidad){
+        if(cantidad<0){
+            System.out.println("La cantidad no puede ser negativa");
+        }else{
+            saldo += cantidad;
+            System.out.println("Se ha retirado la cantidad de "+cantidad+"€");
+        }
+    }
     @Override
     public String toString() {
         return "Cuenta [numeroCuenta=" + numeroCuenta + ", saldo=" + saldo + ", titular=" + titular + "]";

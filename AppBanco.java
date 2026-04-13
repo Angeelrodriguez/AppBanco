@@ -8,5 +8,8 @@ public class AppBanco {
         Cuenta cuenta1 = new Cuenta(122545, 118565.5, c1);
         System.out.println(cuenta1);
         System.out.println("Fin de programa");
+        cuenta1.ingreso(1000);
+        cuenta1.retiro(100);
+
     }
 }
