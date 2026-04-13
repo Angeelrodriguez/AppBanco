@@ -10,6 +10,6 @@ public class AppBanco {
         System.out.println("Fin de programa");
         cuenta1.ingreso(1000);
         cuenta1.retiro(100);
-
+        System.out.println("El saldo actual es"+ cuenta1.getSaldo());
     }
 }

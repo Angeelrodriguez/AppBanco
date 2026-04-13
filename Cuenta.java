@@ -40,7 +40,7 @@ public class Cuenta {
         if(cantidad<0){
             System.out.println("La cantidad no puede ser negativa");
         }else{
-            saldo += cantidad;
+            saldo -= cantidad;
             System.out.println("Se ha retirado la cantidad de "+cantidad+"€");
         }
     }
